@@ -162,9 +162,8 @@ Kademlia(alias Kad) est un réseau de recouvrement créé pour décentraliser le
 d'échange de fichiers Peer-to-Peer. Le protocole précise la structure du réseau Kademlia, les
 communications entre les noeuds et l'échange d'information. Les noeuds communiquent grâce au
 protocole UDP.
-Nous vous conseillons de lire en détails le fonctionnement de kademlia dans l’annexe 
-Kademlia.pdf
-
+Nous vous conseillons de lire en détails le fonctionnement de kademlia sur
+[Kademlia](https://github.com/yassinebj3/GL-WebPeerSXP/blob/master/KADEMLIA.pdf)
 # Projet kad-webrtc : 
 kad-webrtc est un projet qui implémente une DHT en utilisant l'algorithme kademlia et qui se base sur WebRTC qui assure une connexion peer2peer entre deux navigateurs.
 le projet offre la possibilité comprendre le mécanisme des DHT et manipuler des objets dans un réseaux P2P 
@@ -233,17 +232,17 @@ On va tout d’abord télécharger le projet de Kad-WebRTC sur git, sur le fichi
 On va commencer par la page html principal se trouvant dans le dossier “webrtc-browser-interactive”, si on consulte le fichier “index.html”, on trouve du code html basique interprétant la page principal, rien d’extraordinaire pour le moment.
 Une fois sur la page, on rentre notre propre ID, on appuie sur “Launch Node”, ce qui va appeler une fonction dans le fichier “index.browser.js”:
 ```sh
-“document.querySelector('#node').addEventListener('submit', function (e) {...}):” 
+document.querySelector('#node').addEventListener('submit', function (e) {...}):
 ```
 Cela en gros attribuera un identifiant avec lequel la connection se fera au serveur. Quelques instructions qui expliquent ça:
 ```sh
-“var element = document.querySelector('#node input[name=id]');
-  var id_string = element.value;”
+var element = document.querySelector('#node input[name=id]');
+var id_string = element.value;
 ```
 Cette instruction récupère l'élément dont l’ID est “node” qui contient un “input” dont le “name=id” dans le fichier “index.html”, qui par la suite sera stockée dans la variable “id_string”.
 L’identifiant est attribué en fonction du ‘input’ crypté en SHA1. 
 ```sh
-“webSocket.on('open', function() {...}):”
+webSocket.on('open', function() {...}):
 ```
 cette fonction permet de créer un noeud (qui sera nous), puis de se connecter avec notre ID.
 
