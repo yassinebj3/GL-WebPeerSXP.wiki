@@ -195,7 +195,7 @@ Le projet kad-utilise le framework node.js qui utilise javascript dans un serveu
 Avant de faire les tests, nous verrons le fonctionnement du projet.
 Pour lancer le projet, il suffit de démarrer le serveur qui se trouve dans le dossier kad-webrtc-master/examples/shared/. en utilisant la commande utiliser la commande .
 ```shr
-node serveur.js. 
+node server.js. 
 ```
 Puis il suffit d’ouvrir dans un browser l’index de l'exemple : 
 
