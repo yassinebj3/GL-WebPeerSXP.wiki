@@ -325,6 +325,8 @@ server.on('request', function(req, res) {..});
 ```
 # Tests et robustesse : 
 Créer plusieur noeud dans un seul browser que ce passe-t-il?
+[[https://github.com/yassinebj3/GL-WebPeerSXP/blob/master/photos/kad18.PNG|alt=octocat]]
+
 Interprétation. Qu’est ce que ça signifie? Bonne question mes amis.
 
 Stockage d’élément sur une même clé:
@@ -428,10 +430,10 @@ Nous allons voir dans ce qui suit quelques captures d’écrans qui montre le r�
 La table de hachage permet de stocker des valeurs à des clés uniques générés à partir d’une chaine de caractère via l’algorithme de Hachage SHA1 . Cette unicité de clé, restreint l’utilisateur à effectuer une recherche multicritère dans une architecture distribuée et minimise la probabilité de trouver exactement le même mot cherché (marseille != marseilles).
 Dans un site d’annonce, vous avez le choix de choisir les méthodes de recherche, soit en utilisant la recherche rapide, soit en parcourant les annonces d’un thème choisi et récupérer les annonces intéressantes. À partir de cette idée et le paradigme de plage d’adresse du réseau qui permet d’identifier à un emplacement exact le domaine d’adresses, nous avons définit des intervalles de numéros pour chaque catégorie de tels sorte l’utilisateur connait le domaine de recherche. En fait la restriction en des sous-domaines l’abstraction à des niveaux encore plus bas affine le résultat et augmente la précision sur l’objet cherché.
 Ainsi dans cette implémentation, nous avons réglé le problème d’écrasement des clés en stockant les annonces qui utiliseront le même numéro.
-Publication d’une annonce :
+### Publication d’une annonce :
 Notre système stocke des clés aléatoires qui appartiennent à l’intervalle des numéros correspondants au thème et au sous-thème choisis :
 Exemples : Education [1..20] à Livres [1..10] && Universités [11..20]
-Recherche d’une annonce :
+### Recherche d’une annonce :
 L’utilisateur doit obligatoirement choisir le thème et le sous thème de recherche qui restreindront l’intervalle de recherche. Dans le cas où il y en a plusieurs annonces par clés , elles seront toutes affichées.
 Explication du code : lorsque l’utilisateur choisit une catégorie parmis la liste  , un script active une deuxième liste de sous-catégorie dépendante de la catégorie choisie :
 
@@ -545,6 +547,7 @@ document.querySelector('#put').addEventListener('submit', function (e) {
   var key_string = "L"+Math.floor((Math.random() * 10) + 61);}
     else {var key_string = "L"+Math.floor((Math.random() * 10) + 71);}
 }
+)};
 ```
 ### TODO List : 
 - S'assurer de l'unicité des noeuds 
