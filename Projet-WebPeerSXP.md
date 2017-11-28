@@ -33,7 +33,7 @@ Après l’installation et le test des projets, nous avons constaté que « Kad-
 ### Projet « kad-webrtc » : 
 L’installation du projet se fait via la commande :
 ```sh
-npm install --global 
+npm install 
 /* En cas d'erreurs */ 
 npm install hat && npm install kad && npm install simple-peer
 ```
