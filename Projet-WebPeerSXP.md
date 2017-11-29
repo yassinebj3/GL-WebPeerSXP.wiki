@@ -441,6 +441,8 @@ Nous avons parasité la connexion avec “Test2”. Il est toujours possible de 
 
 Le but est de mettre en évidence les principaux problèmes liées aux rafraîchissement d'une page ou à la fermeture du navigateur.
 
+[[https://github.com/yassinebj3/GL-WebPeerSXP/blob/master/photos/kad19.PNG|alt=octocat]]
+
 Après avoir créé l’ensemble des nœuds , nous réalisons les étapes décrites ci-dessous : 
 
 * Création d’un lien (Node1,Node2)
