@@ -503,7 +503,7 @@ Notre système stocke des clés aléatoires qui appartiennent à l’intervalle 
 
 ### Recherche d’une annonce : 
 L’utilisateur doit obligatoirement choisir le thème et le sous thème de recherche qui restreindront l’intervalle de recherche. Dans le cas où il y en a plusieurs annonces par clés , elles seront toutes affichées.
-###Explication du code : 
+### Explication du code : 
 lorsque l’utilisateur choisit une catégorie parmi la liste  , un script active une deuxième liste de sous-catégorie dépendante de la catégorie choisie :
 
 ```sh 
