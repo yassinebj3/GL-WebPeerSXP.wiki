@@ -380,12 +380,6 @@ server.on('request', function(req, res) {..});
 
 # Tests et robustesse : 
 
-Créer plusieurs nœuds dans un seul onglet Navigateur que ce passe-t-il?
-
-[[https://github.com/yassinebj3/GL-WebPeerSXP/blob/master/photos/kad18.PNG|alt=octocat]]
-
-##### Interprétation. Qu’est ce que ça signifie? Bonne question mes amis.
-
 ### Stockage d’élément sur une même clé:
 nous mettons en évidence, la possibilité d'écraser les éléments stockés, à tout moment avec n’importe quel utilisateur.
 Pour cela nous repartons sur l’exemple simple suivant:
@@ -445,7 +439,22 @@ Nous avons parasité la connexion avec “Test2”. Il est toujours possible de 
 
 ### Rafraîchissement ou fermeture d’une page:
 
-Lors de Rafraîchissement ou fermeture de la page après la lancement d'un noeud , nous aurons plus accés au noeud déja crée . Si un autre nœud de réseau essaye de se connecter à lui, il réussit. 
+Le but est de mettre en évidence les principaux problèmes liées aux rafraîchissement d'une page ou à la fermeture du navigateur.
+
+Après avoir créé l’ensemble des nœuds , nous réalisons les étapes décrites ci-dessous : 
+
+* Création d’un lien (Node1,Node2)
+* Création d’un lien (Node2,Node3)
+
+- placer une valeur “Tomate” à partir de Node1
+- Rafraîchir la page sur laquelle Node1 tourne
+
+- Création de Node4 sur la page rafraîchis. Il est maintenant possible de connecter Node4, mais Node1 n’est plus visible par ses congénère. Cependant Node1 n’a pas été supprimé, il est toujours possible d’accéder à “Tomates”.
+ 
+- Node5  ne peut plus se connecter à Node1, le seul qui en soit capable est Node4 . Cependant Node5 est tout à fait capable de se connecter à un autre noeud et d’accéder au éléments de Node1.
+
+nous avons déduit que à la fermeture ou bien le rafraîchissement de la page , le noeud ne sera pas détruit. Il faudra donc vérifier que l'utilisateur garde son navigateur ouvert, sinon il faudra supprimer le noeud.
+
 
 # Test de robustesse:
 
