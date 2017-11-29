@@ -4,6 +4,7 @@
 - Listes des projets testés (Installations)
 - Principe de kademlia
 - Projet kad-webrtc
+- Projet WebPeerSXP
 - Architecture 
 - Manuel d’utilisation
 - Guide du code
@@ -180,7 +181,14 @@ Nous vous conseillons de lire en détails le fonctionnement de kademlia :
 
 # Projet kad-webrtc : 
 kad-webrtc est un projet qui implémente des tables de hachages distribuées (DHT) en utilisant l'algorithme kademlia en se basant sur WebRTC qui assure une connexion peer2peer entre deux navigateurs.
-le projet offre la possibilité de comprendre le mécanisme des DHT et manipuler des objets dans un réseaux P2P 
+le projet offre la possibilité de comprendre le mécanisme des DHT et manipuler des objets dans un réseaux P2P . 
+Ainsi le projet kad-webrtc est le noyau de notre projet webPeerSXP
+
+# Projet WebPeerSXP :
+
+WebPeerSXP est un projet qui implémente une DHT en utilisant l'algorithme kademlia et qui se base sur WebRTC qui assure une connexion peer2peer entre deux navigateurs. le projet offre la possibilité comprendre le mécanisme des DHT et manipuler des objets dans un réseaux P2P. Ce projet présente essentiellement des explications sur le projet kad-webrtc et implémente quelques exemples afin d'améliorer un peu le fonctionnement de kad-webrtc .
+
+WebPeerSXP a pour objectif d'intégrer WebRTC dans le projet [SXP](https://github.com/pja35/SXP).
 
 # Architecture : 
 le pair à pair est modèle de réseau informatique qui peut avoir une architecture centralisée ou bien 
